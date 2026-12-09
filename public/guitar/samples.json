@@ -1,0 +1,57 @@
+{
+  "samples": [
+    {
+      "pitch": 36,
+      "file": "36.wav"
+    },
+    {
+      "pitch": 40,
+      "file": "40.wav"
+    },
+    {
+      "pitch": 45,
+      "file": "45.wav"
+    },
+    {
+      "pitch": 48,
+      "file": "48.wav"
+    },
+    {
+      "pitch": 52,
+      "file": "52.wav"
+    },
+    {
+      "pitch": 55,
+      "file": "55.wav"
+    },
+    {
+      "pitch": 59,
+      "file": "59.wav"
+    },
+    {
+      "pitch": 64,
+      "file": "64.wav"
+    },
+    {
+      "pitch": 67,
+      "file": "67.wav"
+    },
+    {
+      "pitch": 72,
+      "file": "72.wav"
+    },
+    {
+      "pitch": 77,
+      "file": "77.wav"
+    },
+    {
+      "pitch": 82,
+      "file": "82.wav"
+    },
+    {
+      "pitch": 85,
+      "file": "85.wav"
+    }
+  ],
+  "mute": "mute.wav"
+}
